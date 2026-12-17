@@ -1,4 +1,0 @@
-name: ec34_nordic_esb
-build:
-  cmake: .
-  kconfig: Kconfig

@@ -1,3 +1,0 @@
-description: EC34 physical receiver mode keys
-compatible: "ec34,receiver-mode"
-include: one_param.yaml
